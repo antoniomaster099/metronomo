@@ -1,2 +1,12 @@
-# metronomo
-Quando il professore ha detto “in questa lezione voglio che sperimentiate con il buzzer e creiate un progetto” Da aspirante musicista sapevo che il mio progetto sarebbe stato la cosa che più mi tormentava nelle ultime settimane Un metronomo
+#metronomo
+
+
+#Materiali
+1x Arduino UNO R4 WiFi
+2x Cavi maschio-femmina
+5x Cavi maschio-maschio
+3x Resistenza 220Ω
+1x buzzer
+4x LED (rosso, giallo x3)
+#Librerie utilizzate
+nessuna
